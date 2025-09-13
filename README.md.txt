@@ -9,7 +9,7 @@ The purpose of this project is to practice responsive layouts, flexbox, and grid
 - Grid-based layout
 - Styled buttons and sections
 
-## Tech Stack
+## Tech Stack 
 - HTML5
 - CSS3 (Flexbox, Grid, Media Queries)
 
