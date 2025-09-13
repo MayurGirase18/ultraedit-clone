@@ -1,0 +1,271 @@
+* {
+    font-family: 'Segoe UI';
+}
+
+header {
+    display: flex;
+    margin: 19px;
+    justify-content: center;
+}
+
+.logo img {
+    width: 175px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 92%;
+}
+
+.menu ul {
+    display: flex;
+    gap: 35px;
+}
+
+.menu ul li {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+svg {
+    margin: -3px;
+    width: 23px;
+    height: 18px;
+}
+
+.box1 {
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.button1 {
+
+    font-weight: 700;
+    border: 2px solid black;
+    display: flex;
+    padding: 11px 20px;
+    height: 14px;
+    width: 78px;
+    align-items: center;
+    justify-content: center;
+}
+
+.button2 {
+    display: flex;
+    align-items: center;
+}
+
+.button2 svg {
+    height: 18px;
+    width: 20px;
+    margin: 0 5px 0 10px;
+
+}
+
+.button2 span {
+    font-size: 16px;
+}
+
+.first {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.first span {
+    font-size: 48px;
+    margin: 60px 0 15px 0;
+
+}
+
+.first p {
+    font-size: 24px;
+    width: 65%;
+    text-align: center;
+}
+
+.button3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: white;
+    background: #00b6d1;
+    border-radius: 5px;
+    padding: 12px 20px;
+}
+
+.second div {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    margin: 49px;
+    max-width: 55vw;
+    gap: 10px;
+}
+
+.second div img {
+    border: 2px solid black;
+    border-radius: 34px;
+}
+
+span {
+    font-size: 24px;
+    margin: auto 8px;
+}
+
+.small {
+    font-size: 14px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 302px);
+    gap: 30px;
+    text-align: center;
+    justify-content: center;
+}
+
+.item {
+    font-size: 20px;
+    text-align: center;
+    background: #f9f9f9;
+    padding: 12px;
+}
+
+.item h4 {
+    font-size: 12px;
+    font-weight: 400;
+    padding: 0 0 6px 0;
+}
+
+.grid button {
+    background: #5cb85c;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 5px;
+    border: none;
+    width: 46%;
+    cursor: pointer;
+}
+
+.third div p {
+    font-size: 10px;
+}
+
+.third div p span {
+    display: block;
+    font-size: 8px;
+    word-wrap: break-word;
+    text-align: center;
+    justify-items: center;
+    padding: 0 16px;
+    line-height: 2;
+}
+
+.point {
+    cursor: pointer;
+}
+
+
+/* Tablet (max-width: 1024px) */
+@media (max-width: 1024px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .menu ul {
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .second div {
+        justify-content: center;
+        max-width: 100%;
+        margin: 20px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+    header {
+        margin: 10px;
+    }
+
+    nav {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .logo img {
+        width: 140px;
+    }
+
+    .menu ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .box1 {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .first span {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .first p {
+        font-size: 18px;
+        width: 90%;
+    }
+
+    .second div {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .item {
+        width: 90%;
+        margin: auto;
+    }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+    .first span {
+        font-size: 24px;
+    }
+
+    .button1,
+    .button3 {
+        width: 100%;
+        text-align: center;
+    }
+
+    .button2 span {
+        font-size: 14px;
+    }
+
+    .grid button {
+        width: 100%;
+    }
+}
